@@ -59,8 +59,103 @@ class Main {
         }
         System.out.println("Sum of all elements: " + sum);
         sc.close();
+        }
     }
-}
-Time complexity: O(n)
-Space complexity: O(1)
+    Time complexity: O(n)
+    Space complexity: O(1)
+
+
+    Question 4. Find the maximum element.
+    public class Main {
+	public static void main(String[] args) {
+		int[] a = {34,2,6,23,78,6};
+		
+		int max = a[0];
+		for(int i =1; i<a.length; i++) {
+		    if(max<a[i]) {
+		        max = a[i];
+		    }
+		}
+		System.out.println(max);
+		}
+	}
+
+    Time complexity: O(n)
+    Space complexity: O(1)
+
+    Question 5. Find the minimum element.
+    public class Main{
+	public static void main(String[] args) {
+		int[] a = {34,2,6,23,78,6};
+		
+		int min = a[0];
+		for(int i =1; i<a.length; i++) {
+		    if(min>a[i]) {
+		        min = a[i];
+		    }
+		}
+		System.out.println("Minimum element: " +min);
+		}
+	}
+
+    Time complexity: O(n)
+    Space complexity: O(1)
+
+    Question 6. Count even and odd numbers.
+    public class Main{
+	public static void main(String[] args) {
+	    int[] a = {34,6,87,89,4,67,22,68,98};
+		int even = 0;
+		int odd = 0;
+		
+		for(int i =0; i<a.length; i++) {
+		    if(a[i]%2==0) {
+		        even++;
+		    }
+		    else {
+		        odd++;
+		    }
+		}
+		System.out.println("Even numbers are: "+even);
+		System.out.println("Odd numbers are: "+odd); 
+		}
+	}
+    
+    Time complexity: O(n)
+    Space complexity: O(1)
+
+
+    Question 7. Count positive, negative and zero elements.
+    class Main {
+    public static void main(String[] args) {
+        int[] a = {21,-56,-59,0,12,54,-89};
+        int pos = 0;
+        int neg = 0;
+        int zero = 0;
+
+        for(int i=0; i<a.length; i++) {
+            if(a[i]>0) {
+                pos++;
+            }
+            else if(a[i]<0) {
+                neg++;
+            }
+            else {
+                zero++;
+            }
+        }
+        System.out.println("Positive numbers: " + pos);
+         System.out.println("Negative numbers: " + neg);
+         System.out.println("Zero numbers: " + zero);
+        }
+    }
+
+    Time complexity: O(n)
+    Space complexity: O(1) \\if we don't consider the inputs\\
+
+
+    Question 8. Linear search.
+    
+
+    
 
