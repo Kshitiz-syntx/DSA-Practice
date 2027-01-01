@@ -155,6 +155,49 @@ class Main {
 
 
     Question 8. Linear search.
+	class Main {
+    public static void main(String[] args) {
+        int[] a = {54,56,2,89,56,90,8};
+        int target = 9;
+
+        for(int i =0; i<a.length; i++) {
+            if(a[i]==target) {
+                System.out.println("Target found at: " +(i+1));
+                return;
+            }
+        }
+        System.out.print("Element not found");
+    	}
+	}
+
+	Time complexity: O(n)
+    Space complexity: O(1)
+
+
+	Question 9. Reverse an array.
+	class Main {
+    public static void main(String[] args) {
+        int[] a = {54,56,2,89,56,90,8};
+        int start = 0;
+        int end = a.length-1;
+
+        while(start<end) {
+            int temp = a[start];
+            a[start] = a[end];
+            a[end] = temp;
+
+            start++;
+            end--;
+        }
+        System.out.print("Reversed array: ");
+        for(int i=0; i<a.length; i++) {
+            System.out.print(a[i] +" ");
+        }
+   	 }
+	}
+
+	Time complexity: O(n)
+    Space complexity: O(1)
     
 
     
